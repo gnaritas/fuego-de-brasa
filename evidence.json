@@ -1,0 +1,104 @@
+{
+ "card": "t_22b0f9b2",
+ "slug": "fuego-de-brasa",
+ "shop": "Fuego De Brasa, Gettysburg PA",
+ "build": {
+  "pages_core": 7,
+  "utility_pages": [
+   "/thanks",
+   "/404"
+  ],
+  "files": 15,
+  "max_page_weight_kb": 20.4,
+  "facts_only": true,
+  "no_hours_on_site": "GBP HoursClosed set (Mon 9-5, Tue-Fri 9-3:30) \u2014 owner-configured booking window, NOT business hours; OMITTED. FB intro lists none.",
+  "no_phone_on_site": "no owner-published phone found (email-only hunt) \u2014 omitted, no fake tel",
+  "claims_with_sources": "see build_pages.py header docstring: GBP pid ChIJiczhRPKsyYkRsUhJNHWY0YM (NAP, $$, Restaurant), PennLive 11-20 inspection roundup (Nov 12 opening, compliance in), own FB Page (menu style, 841 followers, email, $$, 11-27 open post), name etymology (es.dict.net + Firefly, 'fuego+de brasa')"
+ },
+ "railway": {
+  "host": "https://fuego-de-brasa-demo.up.railway.app",
+  "shell_project": "604a72a9-09eb-4169-920d-e64619651640",
+  "service_id": "57a88a7b-0cb8-485f-8b08-0dea49f25abf",
+  "deploys": [
+   "9a2aafa6-1103-410a-9171-0aa827d84ba6 (build)",
+   "c18d07d7-7896-4628-8c5b-33e95afb2324 (breadcrumb fix)"
+  ],
+  "domain": "fuego-de-brasa-demo.up.railway.app (railway domain update, verified live)",
+  "brevo_var": "BREVO_API_KEY set via --stdin xkeysib-onward slice (pitfall honored)"
+ },
+ "live_bytes_match": {
+  "first_deploy": "15 files sha256[:16] == local (all)",
+  "fix_redeploy": "15 files sha256[:16] == local (all)",
+  "pixel_sha": "693d949d8c3fdc7fd4ace7c340b5f177a9f0c5be7bafee8bc93a7d88b7523d75",
+  "og_png_sha": "5566ccd626c3478c97053930095eecf09ab0f810db41eaccf1efe9fbae2cdb57",
+  "og_png": "1200x630, 95056 B, live==local, vision CLEAN",
+  "x_robots": "noindex,nofollow on html + style.css (live headers)"
+ },
+ "render_sweep": {
+  "dom_gates": "render_sweep.py RESULT PASS, 10 paths x 2 viewports (1280/390 dsf1), 0 overflow_px, 0 console errors (except expected 404 resource log), 0 stub-height, headers visible, titles from served bytes",
+  "vision_battery": "OpenRouter google/gemini-2.5-flash 21 shots + og, artifact guards in prompt, round1 + round2; results: shots/vision-results*.json",
+  "real_defects_found_fixed": [
+   "breadcrumb separator missing -> 'HOMETHE GRILL' on 3-level pages (markup fix in build_pages.py crumb_nav, regenerated, redeployed c18d07d7, live bytes re-matched, round-2 shots read 'THE GRTLL'-> measured 'THE GRILL' innerText OK)"
+  ],
+  "claims_refuted_by_measurement": [
+   "all 'clipped' claims (0 rect flags both viewports, 0 internal scrollW overflow)",
+   "'HOMETHE GRILL' typo (innerText measures correct)",
+   "wordmark space (single span 'Fuego de Brasa')",
+   "input/label misalignment (full-width inputs under labels = nested design)",
+   "footer Facebook clipped (scrollbar-gutter, flags=0)"
+  ],
+  "map_adjudicated": "blank-map claim = capture artifact; dwell+element capture proves tiles: shots/map-mobile-proof.png 2039 distinct colors; embed URL curl 200 to google.com/maps/embed pb 619 Baltimore St"
+ },
+ "relay_proven": {
+  "test": "POST /contact form payload -> 303 /thanks; railway logs show CONTACT in + MAILSENT 201 messageId <dca0f3e2b8024606b135e11123b861e5.20261128051229509@yahoo.com> to=to=fuegodebrasa@yahoo.com replyTo=jarvis+websites@onsmalltalk.com",
+  "note": "actual logged to = fuegodebrasa@yahoo.com; replyTo jarvis+websites@onsmalltalk.com; subject [Fuego de Brasa] website contact from Test Sender"
+ },
+ "gates": {
+  "_verify": {
+   "first": {
+    "status": "PASS",
+    "fail": [],
+    "warn": []
+   },
+   "after_fix": {
+    "site_status": "PASS",
+    "fail": [],
+    "warn": []
+   }
+  },
+  "no_site_dispatch": "re-verified 11-28: 8 stems x TLD dig empty; Verisign RDAP 404 (.com x8); rdap.org 404 (.net/.org/.shop/.co/.us x12); SERP FB-only; GBP pid embed zero non-google hosts; FB intro carries no domain",
+  "email_provenance": "own FB Page Intro self-published, re-proven headless at dispatch (script leg)"
+ },
+ "pitch": {
+  "staged": "2026-11-28T12:2xZ",
+  "script": "_pitch_fuego-de-brasa.send.py",
+  "draft": "_pitch_fuego-de-brasa.md",
+  "arm": "v6 (sha256(slug) parity even)",
+  "words": 103,
+  "links": 2,
+  "pixel": "open?t=fuego-de-brasa-t1 200 gif proven",
+  "guard": "name-hits = own lineage only (no_contact 11-27 -> flip_reconfirm 11-28, non-blocking); email-rows empty (yahoo inbox first lane use, MX mta5/6/7 alive)",
+  "liveness": "13 stems all 000 no-A (claim holds)",
+  "email_liveness": "headless FB intro render: email+619 present (682 B innerText)",
+  "window": "recipient EST 05:5x outside 07:00-17:00 -> parked SCHEDULED_UNTIL 2026-11-28T07:30:00-05:00; envelope-resume + registry guard = no double-send",
+  "sent": null,
+  "followup_due": "2026-12-04",
+  "mature_on": "2026-12-11",
+  "age_tag": "brand_new (PA opening inspection 11-12 proxy)"
+ },
+ "git": {
+  "repo": "gnaritas/fuego-de-brasa",
+  "commits": [
+   "c0edb29 build",
+   "187f087 close-out"
+  ],
+  "pushed": true
+ },
+ "lane_db": {
+  "deploys_row": true,
+  "service_row": true,
+  "export_verify": "IDENTICAL x5",
+  "shop_tz": "America/New_York seeded (close-out + will re-seed at send)"
+ },
+ "shots_dir": "shots/ + shots/v/ + shots/map-mobile-proof.png (durable, committed 187f087)"
+}
