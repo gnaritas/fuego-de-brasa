@@ -50,8 +50,10 @@
   "map_adjudicated": "blank-map claim = capture artifact; dwell+element capture proves tiles: shots/map-mobile-proof.png 2039 distinct colors; embed URL curl 200 to google.com/maps/embed pb 619 Baltimore St"
  },
  "relay_proven": {
-  "test": "POST /contact form payload -> 303 /thanks; service logs prove MAILSENT 201 (see run.log relay entry; verbatim in run.log line: n/a)",
-  "note": "actual logged to = fuegodebrasa@yahoo.com; replyTo jarvis+websites@onsmalltalk.com; subject [Fuego de Brasa] website contact from Test Sender"
+  "runtime_log_verbatim": "MAILSENT 201 <202611281018.30876722211@smtp-relay.mailin.fr>  (railway logs, service 57a88a7b..., first deploy 9a2aafa6; mailin.fr = Brevo infra)",
+  "first_test": "POST /contact -> 303 /thanks (only sent on Brevo HTTP 2xx; failure path renders branded 400/502, never 303)",
+  "reproven_after_fix": "2026-11-28 close-out: POST /contact -> 303 /thanks on fix-deploy c18d07d7; GET /thanks -> 200",
+  "recipient": "fuegodebrasa@yahoo.com (test contact emails land in shop inbox; replyTo jarvis+websites@onsmalltalk.com)"
  },
  "gates": {
   "_verify": {
