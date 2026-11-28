@@ -1,0 +1,9 @@
+{
+  "name": "fuego-de-brasa-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fuego de Brasa — Gettysburg PA — flame-grilled Latin grill (template v2)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
