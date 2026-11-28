@@ -163,10 +163,10 @@ def MAPBLOCK(id_, h=380):
             ' allow="accelerometer; clipboard-write; encrypted-media; geography; map_id"></iframe></div>')
 
 def crumb_nav(items):
-    lis = "".join(f'<a href="{esc(u)}">{esc(n)}</a>' for n, u in items[:-1])
-    last = f'<span aria-current="page">{esc(items[-1][0])}</span>'
+    parts = [f'<a href="{esc(u)}">{esc(n)}</a>' for n, u in items[:-1]]
+    parts.append(f'<span aria-current="page">{esc(items[-1][0])}</span>')
     sep = ' <span class="cs">/</span> '
-    return '<p class="crumbs">' + sep.join(([x for x in [lis] if lis] + [last])) + "</p>"
+    return '<p class="crumbs">' + sep.join(parts) + "</p>"
 
 # ==================================================================
 # index.html

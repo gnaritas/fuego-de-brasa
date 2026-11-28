@@ -1,0 +1,107 @@
+[
+ {
+  "file": "404_desktop.png",
+  "verdict": "DEFECTS 1. Footer text \"Facebook\" is clipped",
+  "raw": "VERDICT: DEFECTS 1. Footer text \"Facebook\" is clipped"
+ },
+ {
+  "file": "404_mobile.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "contact_desktop.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "contact_mobile.png",
+  "verdict": "DEFECTS 1. Text input fields are not aligned with their labels.",
+  "raw": "VERDICT: DEFECTS 1. Text input fields are not aligned with their labels."
+ },
+ {
+  "file": "flame-grilled-dinner-gettysburg_desktop.png",
+  "verdict": "DEFECTS 1. \"THE GRTLL\" in breadcrumbs is a typo 2. \"Fuego de Brasa\" in the header wordmark is missing the space between \"de\" and \"Brasa\"",
+  "raw": "VERDICT: DEFECTS 1. \"THE GRTLL\" in breadcrumbs is a typo 2. \"Fuego de Brasa\" in the header wordmark is missing the space between \"de\" and \"Brasa\""
+ },
+ {
+  "file": "flame-grilled-dinner-gettysburg_mobile.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "flame-grilling_desktop.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "flame-grilling_mobile.png",
+  "verdict": "DEFECTS 1. \"Ask the restaurant anything\" button text is clipped",
+  "raw": "VERDICT: DEFECTS 1. \"Ask the restaurant anything\" button text is clipped"
+ },
+ {
+  "file": "index_desktop.png",
+  "verdict": "DEFECTS 1. \"Passed its opening inspection Nov 12\" title is clipped on the left side.",
+  "raw": "VERDICT: DEFECTS 1. \"Passed its opening inspection Nov 12\" title is clipped on the left side."
+ },
+ {
+  "file": "index_mobile.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "latin-grill-baltimore-street_desktop.png",
+  "verdict": "DEFECTS 1. \"A Latin grill with a Spanish name\" title is clipped, missing the word \"a\" 2. \"Fuego de brasa \u2014 fire over coals. The name is Spanish; the kitchen's loyalty is to the flame.\" text is clipped, missing the end of the sentence.",
+  "raw": "VERDICT: DEFECTS 1. \"A Latin grill with a Spanish name\" title is clipped, missing the word \"a\" 2. \"Fuego de brasa \u2014 fire over coals. The name is Spanish; the kitchen's loyalty is to the flame.\" text is clipped, missing the end of the sentence."
+ },
+ {
+  "file": "latin-grill-baltimore-street_mobile.png",
+  "verdict": "DEFECTS 1. \"Send a message\" button text is clipped 2. \"See what's on the coals\" button text is clipped",
+  "raw": "VERDICT: DEFECTS 1. \"Send a message\" button text is clipped 2. \"See what's on the coals\" button text is clipped"
+ },
+ {
+  "file": "nope-missing_desktop.png",
+  "verdict": "DEFECTS 1. \"Facebook\" link is partially cut off",
+  "raw": "VERDICT: DEFECTS 1. \"Facebook\" link is partially cut off"
+ },
+ {
+  "file": "nope-missing_mobile.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "now-open_desktop.png",
+  "verdict": "DEFECTS 1. \"Follow on Facebook\" button text is clipped.",
+  "raw": "VERDICT: DEFECTS 1. \"Follow on Facebook\" button text is clipped."
+ },
+ {
+  "file": "now-open_mobile.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "og.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "privacy_desktop.png",
+  "verdict": "DEFECTS 1. The word \"information\" in the main heading \"How this site handles your information\" is clipped on the right side.",
+  "raw": "VERDICT: DEFECTS 1. The word \"information\" in the main heading \"How this site handles your information\" is clipped on the right side."
+ },
+ {
+  "file": "privacy_mobile.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "thanks_desktop.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "thanks_mobile.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ }
+]

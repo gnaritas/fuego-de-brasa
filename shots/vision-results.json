@@ -1,0 +1,107 @@
+[
+ {
+  "file": "404_desktop.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "404_mobile.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "contact_desktop.png",
+  "verdict": "DEFECTS 1. \"Reach the restaurant\" title is clipped on the right side. 2. The map frame is clipped on the right side, cutting off part of the map controls and street names.",
+  "raw": "VERDICT: DEFECTS 1. \"Reach the restaurant\" title is clipped on the right side. 2. The map frame is clipped on the right side, cutting off part of the map controls and street names."
+ },
+ {
+  "file": "contact_mobile.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "flame-grilled-dinner-gettysburg_desktop.png",
+  "verdict": "DEFECTS 1. \"HOMETHE GRILL\" is a typo, should be \"HOME THE GRILL\"",
+  "raw": "VERDICT: DEFECTS 1. \"HOMETHE GRILL\" is a typo, should be \"HOME THE GRILL\""
+ },
+ {
+  "file": "flame-grilled-dinner-gettysburg_mobile.png",
+  "verdict": "DEFECTS 1. \"HOMETHE GRILL\" is a single word, should be \"HOME THE GRILL\"",
+  "raw": "VERDICT: DEFECTS 1. \"HOMETHE GRILL\" is a single word, should be \"HOME THE GRILL\""
+ },
+ {
+  "file": "flame-grilling_desktop.png",
+  "verdict": "DEFECTS 1. \"Everything over coals\" title is clipped on the right side",
+  "raw": "VERDICT: DEFECTS 1. \"Everything over coals\" title is clipped on the right side"
+ },
+ {
+  "file": "flame-grilling_mobile.png",
+  "verdict": "DEFECTS 1. \"Ask the restaurant anything\" button text is clipped",
+  "raw": "VERDICT: DEFECTS 1. \"Ask the restaurant anything\" button text is clipped"
+ },
+ {
+  "file": "index_desktop.png",
+  "verdict": "DEFECTS 1. \"Passed its opening inspection Nov 12\" title is clipped on the right side.",
+  "raw": "VERDICT: DEFECTS 1. \"Passed its opening inspection Nov 12\" title is clipped on the right side."
+ },
+ {
+  "file": "index_mobile.png",
+  "verdict": "DEFECTS 1. The map frame is empty, showing only a dark background with a light gray border.",
+  "raw": "VERDICT: DEFECTS 1. The map frame is empty, showing only a dark background with a light gray border."
+ },
+ {
+  "file": "latin-grill-baltimore-street_desktop.png",
+  "verdict": "DEFECTS 1. \"Spanish name\" title is clipped 2. \"fire over coals\" description is clipped 3. \"Homethe Grill\" text is clipped 4. \"Gettysburg-rooted\" title is clipped 5. \"Facebook posts from the kitchen\" paragraph is clipped 6. \"See what's on the coals\" button text is clipped",
+  "raw": "VERDICT: DEFECTS 1. \"Spanish name\" title is clipped 2. \"fire over coals\" description is clipped 3. \"Homethe Grill\" text is clipped 4. \"Gettysburg-rooted\" title is clipped 5. \"Facebook posts from the kitchen\" paragraph is clipped 6. \"See what's on the coals\" button text is clipped"
+ },
+ {
+  "file": "latin-grill-baltimore-street_mobile.png",
+  "verdict": "DEFECTS 1. \"HOMETHE GRILL\" is a single word, should be \"HOME / THE GRILL\" or \"HOME THE GRILL\" 2. The \"Send a message\" button text is clipped on the right side. 3. The \"See what's on the coals\" button text is clipped on the right side.",
+  "raw": "VERDICT: DEFECTS 1. \"HOMETHE GRILL\" is a single word, should be \"HOME / THE GRILL\" or \"HOME THE GRILL\" 2. The \"Send a message\" button text is clipped on the right side. 3. The \"See what's on the coals\" button text is clipped on the right side."
+ },
+ {
+  "file": "nope-missing_desktop.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "nope-missing_mobile.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "now-open_desktop.png",
+  "verdict": "DEFECTS 1. \"Follow on Facebook\" button text is clipped",
+  "raw": "VERDICT: DEFECTS 1. \"Follow on Facebook\" button text is clipped"
+ },
+ {
+  "file": "now-open_mobile.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "og.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "privacy_desktop.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "privacy_mobile.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "thanks_desktop.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "file": "thanks_mobile.png",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ }
+]
