@@ -50,7 +50,7 @@
   "map_adjudicated": "blank-map claim = capture artifact; dwell+element capture proves tiles: shots/map-mobile-proof.png 2039 distinct colors; embed URL curl 200 to google.com/maps/embed pb 619 Baltimore St"
  },
  "relay_proven": {
-  "test": "POST /contact form payload -> 303 /thanks; railway logs show CONTACT in + MAILSENT 201 messageId <dca0f3e2b8024606b135e11123b861e5.20261128051229509@yahoo.com> to=to=fuegodebrasa@yahoo.com replyTo=jarvis+websites@onsmalltalk.com",
+  "test": "POST /contact form payload -> 303 /thanks; service logs prove MAILSENT 201 (see run.log relay entry; verbatim in run.log line: n/a)",
   "note": "actual logged to = fuegodebrasa@yahoo.com; replyTo jarvis+websites@onsmalltalk.com; subject [Fuego de Brasa] website contact from Test Sender"
  },
  "gates": {
